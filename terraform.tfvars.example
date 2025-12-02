@@ -1,0 +1,29 @@
+# AWS Region for deployment
+aws_region = "us-east-1"
+
+# Environment name
+environment = "dev"
+
+# Project name for tagging
+project_name = "eks-cluster"
+
+# EKS Cluster configuration
+cluster_name    = "my-eks-cluster"
+cluster_version = "1.28"
+
+# VPC configuration
+vpc_cidr = "10.0.0.0/16"
+
+# Availability zones (must match region)
+availability_zones = ["us-east-1a", "us-east-1b", "us-east-1c"]
+
+# Subnet CIDR blocks
+private_subnet_cidrs = ["10.0.1.0/24", "10.0.2.0/24", "10.0.3.0/24"]
+public_subnet_cidrs  = ["10.0.101.0/24", "10.0.102.0/24", "10.0.103.0/24"]
+
+# Node group configuration
+node_instance_type = "t3.medium"
+node_desired_size  = 4
+node_min_size      = 4
+node_max_size      = 6
+node_disk_size     = 50
